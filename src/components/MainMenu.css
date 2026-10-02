@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body{
+  overflow:hidden;
+}
+.main-menu {
+  width: 100vw;
+  height: 100vh;
+
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f5eadc;
+}
+
+.bg {
+   width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: fill;
+  object-position: center;
+}
+
+.menu-btn {
+    position: absolute;
+    left: 10%;
+    top: 15%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-btn button {
+    border: none;
+    outline: none;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+
+    transition: transform 0.25s ease;
+}
+
+.menu-btn button img {
+    display: block;
+    width: 350px;
+    height: auto;
+}
+
+.menu-btn button:hover {
+    transform: translateX(12px) scale(1.03);
+}
+
+.menu-btn button:active {
+    transform: scale(0.97);
+}
+
+.cat {
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    left: 55%;
+    bottom: -20%;
+}
+
+.cat-body {
+    position: absolute;
+
+    width: 50%;
+    z-index: 2;
+}
+
+.cat-tail {
+    position: absolute;
+
+    width: 50%;
+    z-index: 3;
+}
+
+.cat-tail {
+    position: absolute;
+
+    width: 50%;
+    z-index: 3;
+
+   transform-origin: 25% 70%;
+
+    animation: tailWag 2.5s ease-in-out infinite;
+}
+
+@keyframes tailWag {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+
+}

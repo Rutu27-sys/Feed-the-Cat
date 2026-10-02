@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.Play-ui {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #f5eadc;
+}
+
+
+.Play-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+
+.Play-ui-container {
+  position: absolute;
+  top: 5%;
+  left: 5%;
+  z-index: 10;
+}
+
+
+.Play-ui-container button {
+  border: none;
+  outline: none;
+  padding: 12px 24px;
+  background: transparent;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.Play-ui-container button:hover {
+  transform: scale(1.05);
+  background: #e07b00;
+}
+
+.Play-cat {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+
+  left: 0;
+  bottom: 10%;
+
+  z-index: 5;
+}
+
+.Play-cat-body {
+    position: absolute;
+
+    width: 100%;
+    z-index: 3;
+}
+
+.Play-cat-tail {
+    position: absolute;
+
+    width: 100%;
+    z-index: 2;
+
+   transform-origin: 25% 70%;
+
+    animation: tailWag 2.5s ease-in-out infinite;
+}
+
+@keyframes tailWag {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+
+}
+
+.Play-cat-ex1{
+    position: absolute;
+
+    width: 100%;
+    z-index: 4;
+}
