@@ -1,0 +1,13 @@
+.Food_1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80px;
+    z-index: 6;
+}
+
+.Food_1-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

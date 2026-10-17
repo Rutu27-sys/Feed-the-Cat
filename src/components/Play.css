@@ -16,7 +16,6 @@ body {
   background: #f5eadc;
 }
 
-
 .Play-bg {
   position: absolute;
   inset: 0;
@@ -26,14 +25,12 @@ body {
   z-index: 1;
 }
 
-
 .Play-ui-container {
   position: absolute;
   top: 5%;
   left: 5%;
   z-index: 10;
 }
-
 
 .Play-ui-container button {
   border: none;
@@ -45,7 +42,6 @@ body {
   border-radius: 8px;
   cursor: pointer;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-
   transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
@@ -58,28 +54,22 @@ body {
   position: absolute;
   width: 250px;
   height: 250px;
-
   left: 0;
   bottom: 10%;
-
   z-index: 5;
 }
 
 .Play-cat-body {
     position: absolute;
-
     width: 100%;
     z-index: 3;
 }
 
 .Play-cat-tail {
     position: absolute;
-
     width: 100%;
     z-index: 2;
-
-   transform-origin: 25% 70%;
-
+    transform-origin: 25% 70%;
     animation: tailWag 2.5s ease-in-out infinite;
 }
 
@@ -99,9 +89,161 @@ body {
 
 }
 
-.Play-cat-ex1{
+.Play-cat-mouth {
     position: absolute;
+    width: 20%;
+    height: 14%;
+    left: 50%;
+    top: 38%;
+    z-index: 20;
+    pointer-events: none;
+}
 
+.Play-cat-ex1 {
+    position: absolute;
     width: 100%;
     z-index: 4;
+}
+
+.Play-cat-ex2 {
+    position: absolute;
+    width: 100%;
+    z-index: 4;
+    display: none;
+}
+
+.expression-hidden {
+    display: none;
+}
+
+.expression-visible {
+    display: block;
+}
+
+.Play-hud {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    right: 24px;
+    z-index: 40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+}
+
+.Play-score {
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 2px solid #684b40;
+    border-radius: 14px;
+    color: #684b40;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.Play-pause-btn {
+    padding: 12px 20px;
+    border: 2px solid #684b40;
+    border-radius: 14px;
+    background: #fff4d9;
+    color: #684b40;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+.Play-countdown,
+.Play-paused-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(35, 25, 35, 0.45);
+    color: white;
+    text-align: center;
+}
+
+.Play-paused-overlay {
+    pointer-events: none;
+    z-index: 30;
+}
+
+.Play-countdown-number {
+    font-size: 100px;
+    font-weight: bold;
+    animation: countdownPop 0.8s ease-out;
+}
+
+.Play-countdown p,
+.Play-paused-overlay p {
+    font-size: 24px;
+}
+
+.Play-paused-overlay h2 {
+    font-size: 44px;
+}
+
+@keyframes countdownPop {
+    0% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(0.95);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.Play-ui .Play-hud {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    left: auto;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    z-index: 40;
+    pointer-events: none;
+}
+
+.Play-ui .Play-score,
+.Play-ui .Play-pause-btn,
+.Play-ui .Play-menu-btn {
+    position: static;
+    margin: 0;
+}
+
+.Play-ui .Play-pause-btn,
+.Play-ui .Play-menu-btn {
+    pointer-events: auto;
+}
+
+.Play-menu-btn {
+    padding: 12px 20px;
+    border: 2px solid #684b40;
+    border-radius: 14px;
+    background: #f8d5c4;
+    color: #684b40;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Play-menu-btn:hover {
+    background: #efbba5;
 }
