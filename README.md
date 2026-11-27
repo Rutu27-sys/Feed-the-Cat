@@ -37,7 +37,7 @@ The application combines custom visual assets, interactive components, and anima
 ## My Contribution
 I independently worked on designing and developing the project.
 
-My contributions include:
+**My contributions include:**
 
 Conceptualizing the game idea and user experience.
 
